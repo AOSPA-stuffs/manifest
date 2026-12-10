@@ -23,10 +23,9 @@
 
   <!-- AOSPA -->
   <remote  name="aospa"
-           fetch=".."
-           review="gerrit-ssh.aospa.co"
-           revision="vauxite"/>
-
+           fetch="https://github.com/AOSPA"
+           revision="vauxite" />
+  
   <remote  name="bitbucket"
            fetch="https://bitbucket.org"
            revision="vauxite" />

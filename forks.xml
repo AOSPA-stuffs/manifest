@@ -2,7 +2,7 @@
 <manifest>
 
   <!-- Build -->
-  <remove-project name="AOSPA/android_build" />
+  <remove-project name="android_build" />
   <project path="build/make" name="android_build" remote="aospa-kona" >
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
@@ -11,30 +11,30 @@
     <linkfile src="target" dest="build/target" />
     <linkfile src="tools" dest="build/tools" />
   </project>
-  <remove-project name="AOSPA/android_build_soong" />
+  <remove-project name="android_build_soong" />
   <project path="build/soong" name="android_build_soong" remote="aospa-kona" >
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <remove-project name="AOSPA/android_build_release" />
+  <remove-project name="android_build_release" />
   <project path="build/release" name="android_build_release" remote="aospa-kona" />
 
   <!-- Core -->
-  <remove-project name="AOSPA/android_art" />
+  <remove-project name="android_art" />
   <project path="art" name="android_art" remote="aospa-kona" />
-  <remove-project name="AOSPA/android_bionic" />
+  <remove-project name="android_bionic" />
   <project path="bionic" name="android_bionic" remote="aospa-kona" />
 
   <!-- Device -->
-  <remove-project name="AOSPA/android_device_qcom_common" />
+  <remove-project name="android_device_qcom_common" />
   <project path="device/qcom/common" name="android_device_qcom_common" remote="aospa-kona" >
     <linkfile dest="vendor/qcom/build/tasks/generate_extra_images.mk" src="generate_extra_images.mk"/>
   </project>
-  <remove-project name="AOSPA/android_device_qcom_sepolicy_vndr" />
+  <remove-project name="android_device_qcom_sepolicy_vndr" />
   <project path="device/qcom/sepolicy_vndr" name="android_device_qcom_sepolicy_vndr" remote="aospa-kona" />
 
   <!-- External -->
-  <remove-project name="AOSPA/android_external_arm-optimized-routines" />
+  <remove-project name="android_external_arm-optimized-routines" />
   <project path="external/arm-optimized-routines" name="android_external_arm-optimized-routines" remote="aospa-kona" />
   <remove-project name="platform/external/bouncycastle" />
   <project path="external/bouncycastle" name="android_external_bouncycastle" remote="aospa-kona" />
@@ -44,52 +44,52 @@
   <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" remote="aospa-kona" />
 
   <!-- Frameworks -->
-  <remove-project name="AOSPA/android_frameworks_av" />
+  <remove-project name="android_frameworks_av" />
   <project path="frameworks/av" name="android_frameworks_av" remote="aospa-kona" />
-  <remove-project name="AOSPA/android_frameworks_base" />
+  <remove-project name="android_frameworks_base" />
   <project path="frameworks/base" name="android_frameworks_base" remote="aospa-kona" />
-  <remove-project name="AOSPA/android_frameworks_native" />
+  <remove-project name="android_frameworks_native" />
   <project path="frameworks/native" name="android_frameworks_native" remote="aospa-kona" />
   <remove-project name="platform/frameworks/opt/telephony" />
   <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="aospa-kona" />
 
   <!-- Hardware -->
-  <remove-project name="AOSPA/android_hardware_interfaces" />
+  <remove-project name="android_hardware_interfaces" />
   <project path="hardware/interfaces" name="android_hardware_interfaces" remote="aospa-kona" />
-  <remove-project name="AOSPA/android_hardware_qcom_wlan" />
+  <remove-project name="android_hardware_qcom_wlan" />
   <project path="hardware/qcom/wlan" name="android_hardware_qcom_wlan" remote="aospa-kona" />
 
   <!-- Manifest -->
-  <remove-project name="AOSPA/manifest" />
+  <remove-project name="manifest" />
   <project path="manifest" name="manifest" remote="aospa-kona" />
 
   <!-- Packages -->
-  <remove-project name="AOSPA/android_packages_apps_Launcher3" />
+  <remove-project name="android_packages_apps_Launcher3" />
   <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="aospa-kona" />
-  <remove-project name="AOSPA/android_packages_apps_Settings" />
+  <remove-project name="android_packages_apps_Settings" />
   <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="aospa-kona" />
-  <remove-project name="AOSPA/android_packages_apps_ParanoidSettings" />
+  <remove-project name="android_packages_apps_ParanoidSettings" />
   <project path="packages/apps/ParanoidSettings" name="android_packages_apps_ParanoidSettings" remote="aospa-kona" />
-  <remove-project name="AOSPA/android_packages_apps_Paranoid_SystemUI" />
+  <remove-project name="android_packages_apps_Paranoid_SystemUI" />
   <project path="packages/apps/ParanoidSystemUI" name="android_packages_apps_Paranoid_SystemUI" remote="aospa-kona" />
-  <remove-project name="AOSPA/android_packages_services_Telecomm" />
+  <remove-project name="android_packages_services_Telecomm" />
   <project path="packages/services/Telecomm" name="android_packages_services_Telecomm" remote="aospa-kona" />
   <remove-project name="platform/packages/modules/Wifi" />
   <project path="packages/modules/Wifi" name="android_packages_modules_Wifi" remote="aospa-kona" />
 
   <!-- System -->
-  <remove-project name="AOSPA/android_system_core" />
+  <remove-project name="android_system_core" />
   <project path="system/core" name="android_system_core" remote="aospa-kona" />
-  <remove-project name="AOSPA/android_system_sepolicy" />
+  <remove-project name="android_system_sepolicy" />
   <project path="system/sepolicy" name="android_system_sepolicy" remote="aospa-kona" />
 
   <!-- Vendor (peternmuller) -->
-  <remove-project name="AOSPA/android_vendor_aospa" />
+  <remove-project name="android_vendor_aospa" />
   <project path="vendor/aospa" name="android_vendor_aospa" remote="aospa-kona" >
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
   <remove-project name="android_vendor_aospa_prebuilt" />
-  <project path="vendor/aospa/prebuilt" name="android_vendor_aospa_prebuilt" remote="blobs-pnm" />
+  <project path="vendor/prebuilt" name="android_vendor_aospa_prebuilt" remote="blobs-pnm" />
   <remove-project name="android_vendor_google_gms" />
   <project path="vendor/google/gms" name="android_vendor_google_gms" remote="blobs-pnm" clone-depth="1" />
   <remove-project name="android_vendor_google_pixel" />
@@ -98,13 +98,13 @@
   <project path="vendor/qcom/common" name="proprietary_vendor_qcom_common" remote="aospa-kona" />
 
   <!-- Vendor (QCOM QSSI) -->
-  <remove-project name="AOSPA/android_vendor_qcom-opensource_bluetooth-commonsys-intf" />
+  <remove-project name="android_vendor_qcom-opensource_bluetooth-commonsys-intf" />
   <project path="vendor/qcom/opensource/commonsys-intf/bluetooth" name="android_vendor_qcom-opensource_bluetooth-commonsys-intf" remote="aospa-kona" />
 
   <!-- Vendor (QCOM Vendor) -->
-  <remove-project name="AOSPA/android_vendor_qcom-opensource_power" />
+  <remove-project name="android_vendor_qcom-opensource_power" />
   <project path="vendor/qcom/opensource/power" name="android_vendor_qcom-opensource_power" remote="aospa-kona" />
-  <remove-project name="AOSPA/android_vendor_qcom-opensource_usb" />
+  <remove-project name="android_vendor_qcom-opensource_usb" />
   <project path="vendor/qcom/opensource/usb" name="android_vendor_qcom-opensource_usb" remote="aospa-kona" />
 
 </manifest>
