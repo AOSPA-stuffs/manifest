@@ -59,6 +59,10 @@
            fetch="https://github.com/aospa-kona"
            revision="vauxite" />
 
+  <remote  name="stuffs"
+           fetch="https://github.com/AOSPA-stuffs"
+           revision="vauxite" />
+
   <include name="aosp.xml"/>
   <include name="aospa.xml"/>
   <include name="obsolete.xml"/>
