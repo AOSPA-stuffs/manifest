@@ -1,35 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
-  <!-- Build -->
-  <remove-project name="platform/build_repo" />
-  <project path="build/make" name="android_build" remote="aospa" >
-    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
-    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
-    <linkfile src="core" dest="build/core" />
-    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
-    <linkfile src="target" dest="build/target" />
-    <linkfile src="tools" dest="build/tools" />
-  </project>
-  <remove-project name="platform/build/release" />
-  <project path="build/release" name="android_build_release" remote="aospa" />
-  <remove-project name="platform/build/soong" />
-  <project path="build/soong" name="android_build_soong" remote="aospa" >
-    <linkfile src="root.bp" dest="Android.bp" />
-    <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
-  </project>
-
   <!-- Bootable -->
   <remove-project name="platform/bootable/deprecated-ota" />
   <project path="bootable/deprecated-ota" name="android_bootable_deprecated-ota" remote="aospa" />
   <remove-project name="platform/bootable/recovery" />
   <project path="bootable/recovery" name="android_bootable_recovery" remote="aospa" />
-
-  <!-- Core -->
-  <remove-project name="platform/art" />
-  <project path="art" name="android_art" remote="aospa" />
-  <remove-project name="platform/bionic" />
-  <project path="bionic" name="android_bionic" remote="aospa" />
 
   <!-- Device -->
   <remove-project name="device/qcom/common" />
@@ -45,38 +21,16 @@
   </project>
 
   <!-- External -->
-  <remove-project name="platform/external/arm-optimized-routines" />
-  <project path="external/arm-optimized-routines" name="android_external_arm-optimized-routines" remote="aospa" />
   <remove-project name="platform/external/e2fsprogs" />
   <project path="external/e2fsprogs" name="android_external_e2fsprogs" remote="aospa" />
   <remove-project name="platform/external/fastrpc" />
   <project path="external/fastrpc" name="android_external_fastrpc" remote="aospa" />
   <remove-project name="platform/external/jemalloc_new" />
   <project path="external/jemalloc_new" name="android_external_jemalloc-new" remote="aospa" />
-  <remove-project name="platform/external/json-c" />
-  <project path="external/json-c" name="android_external_json-c" remote="aospa" />
   <remove-project name="platform/external/lz4" />
   <project path="external/lz4" name="android_external_lz4" remote="aospa" />
   <remove-project name="platform/external/tinycompress" />
   <project path="external/tinycompress" name="android_external_tinycompress" remote="aospa" />
-
-  <!-- Frameworks -->
-  <remove-project name="platform/frameworks/av" />
-  <project path="frameworks/av" name="android_frameworks_av" remote="aospa" />
-  <remove-project name="platform/frameworks/base" />
-  <project path="frameworks/base" name="android_frameworks_base" remote="aospa" />
-  <remove-project name="platform/frameworks/native" />
-  <project path="frameworks/native" name="android_frameworks_native" remote="aospa" />
-
-  <!-- Hardware -->
-  <remove-project name="platform/hardware/interfaces" />
-  <project path="hardware/interfaces" name="android_hardware_interfaces" remote="aospa" />
-  <remove-project name="platform/hardware/libhardware" />
-  <project path="hardware/libhardware" name="android_hardware_libhardware" remote="aospa" />
-  <remove-project name="platform/hardware/qcom/wlan" />
-  <project path="hardware/qcom/wlan" name="android_hardware_qcom_wlan" remote="aospa" />
-  <remove-project name="platform/hardware/st/nfc" />
-  <project path="hardware/st/nfc" name="android_hardware_st_nfc" remote="aospa" />
 
   <!-- Hardware (Lineage) -->
   <project path="hardware/lineage/compat" name="android_hardware_lineage_compat" remote="aospa" />
@@ -85,9 +39,6 @@
   <remove-project name="kernel/configs" />
   <project path="kernel/configs" name="android_kernel_configs" remote="aospa" />
 
-  <!-- Manifest -->
-  <project path="manifest" name="manifest" remote="aospa" />
-
   <!-- Packages (AOSPA) -->
   <project path="packages/apps/ParanoidDoze" name="android_packages_apps_ParanoidDoze" remote="aospa" />
   <project path="packages/apps/ParanoidPapers" name="android_packages_apps_ParanoidPapers" remote="aospa" />
@@ -95,16 +46,6 @@
   <project path="packages/apps/ParanoidSense" name="android_packages_apps_ParanoidSense" remote="aospa" />
   <project path="packages/apps/ParanoidSystemUI" name="android_packages_apps_Paranoid_SystemUI" remote="aospa" />
   <project path="packages/resources/devicesettings" name="android_packages_resources_devicesettings" remote="aospa" />
-
-  <!-- Packages -->
-  <remove-project name="platform/packages/apps/Launcher3" />
-  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="aospa" />
-  <remove-project name="platform/packages/apps/Settings" />
-  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="aospa" />
-  <remove-project name="platform/packages/modules/Bluetooth" />
-  <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="aospa" />
-  <remove-project name="platform/packages/services/Telecomm" />
-  <project path="packages/services/Telecomm" name="android_packages_services_Telecomm" remote="aospa" />
 
   <!-- Prebuilts (AOSPA) -->
   <project path="prebuilts/extract-tools" name="android_prebuilts_extract-tools" remote="aospa" />
@@ -135,13 +76,6 @@
   <project path="vendor/qcom/sdclang" name="proprietary_vendor_qcom_sdclang" remote="blobs" revision="disabled" />
 
   <!-- Vendor (QCOM QSSI) -->
-  <remove-project name="platform/vendor/qcom-opensource/bluetooth-commonsys-intf" />
-  <project path="vendor/qcom/opensource/commonsys-intf/bluetooth" name="android_vendor_qcom-opensource_bluetooth-commonsys-intf" remote="aospa" />
-  <remove-project name="platform/vendor/qcom-opensource/display-commonsys-intf" />
-  <project path="vendor/qcom/opensource/commonsys-intf/display" name="android_vendor_qcom_opensource_commonsys-intf_display" remote="aospa" >
-    <linkfile dest="vendor/qcom/defs/product-defs/system/display-product-system.mk" src="config/display-product-system.mk" />
-    <linkfile dest="vendor/qcom/defs/product-defs/vendor/display-interfaces-product.mk" src="config/display-interfaces-product.mk" />
-  </project>
   <remove-project name="platform/vendor/qcom-opensource/display-commonsys" />
   <project path="vendor/qcom/opensource/commonsys/display" name="android_vendor_qcom-opensource_display-commonsys" remote="aospa" />
 
