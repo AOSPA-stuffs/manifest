@@ -79,6 +79,8 @@
   <project path="packages/apps/ParanoidSystemUI" name="android_packages_apps_Paranoid_SystemUI" remote="aospa-kona" />
   <remove-project name="platform/packages/services/Telecomm" />
   <project path="packages/services/Telecomm" name="android_packages_services_Telecomm" remote="stuffs" />
+  <remove-project name="platform/packages/modules/adb" />
+  <project path="packages/modules/adb" name="android_packages_modules_adb" remote="stuffs" />
   <remove-project name="platform/packages/modules/Bluetooth" />
   <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="stuffs" />
   <remove-project name="platform/packages/modules/Wifi" />
